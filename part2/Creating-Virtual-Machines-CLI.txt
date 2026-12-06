@@ -100,7 +100,7 @@ You should recieve a comprehensive description of the logs, like this;
 insertId: 1yi48ag2ot6n1n
 jsonPayload:
   actor:
-    user: isaacgounton@gmail.com
+    user: igounton@gmail.com
   event_subtype: compute.instances.insert
   event_timestamp_us: '1598694988980520'
   event_type: GCE_OPERATION_DONE
@@ -141,7 +141,7 @@ operation:
 protoPayload:
   '@type': type.googleapis.com/google.cloud.audit.AuditLog
   authenticationInfo:
-    principalEmail: isaacgounton@gmail.com
+    principalEmail: igounton@gmail.com
   methodName: beta.compute.instances.insert
   request:
     '@type': type.googleapis.com/compute.instances.insert
@@ -167,7 +167,7 @@ timestamp: '2020-08-29T09:56:28.884Z'
 insertId: 1kltirlg10tbghs
 jsonPayload:
   actor:
-    user: isaacgounton@gmail.com
+    user: igounton@gmail.com
   event_subtype: compute.instances.insert
   event_timestamp_us: '1598694984574070'
   event_type: GCE_API_CALL
@@ -215,7 +215,7 @@ operation:
 protoPayload:
   '@type': type.googleapis.com/google.cloud.audit.AuditLog
   authenticationInfo:
-    principalEmail: isaacgounton@gmail.com
+    principalEmail: igounton@gmail.com
   authorizationInfo:
   - granted: true
     permission: compute.instances.create
@@ -307,7 +307,7 @@ a8d1
     status: RUNNING
     targetId: '6026410506544978099'
     targetLink: https://www.googleapis.com/compute/beta/projects/isaac-project1/zones/us-central1-c/instances/isaac-vm
-    user: isaacgounton@gmail.com
+    user: igounton@gmail.com
     zone: https://www.googleapis.com/compute/beta/projects/isaac-project1/zones/us-central1-c
   serviceName: compute.googleapis.com
 receiveTimestamp: '2020-08-29T09:56:25.614497038Z'
